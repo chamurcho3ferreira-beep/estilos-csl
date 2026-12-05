@@ -174,7 +174,7 @@
   </citation>
   <bibliography second-field-align="flush" entry-spacing="0">
     <layout>
-      <text variable="citation-number" prefix="(" suffix=")"/>
+      <text variable="citation-number" prefix="[" suffix="]"/>
       <group delimiter=". " suffix=".">
         <text macro="author"/>
         <choose>
